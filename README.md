@@ -39,5 +39,3 @@ python -m http.server 8080
 
 All colours are CSS variables at the top of `css/styles.css` (`:root` for light, `[data-theme="dark"]` for dark).
 The palette uses ink navy (`#0f1b2d`), warm parchment (`#f6f3ec`), muted brass (`#a9773a`) and sage (`#5e7a6b`).
-# malikumair-dev.github.io
-# malikumair-dev.github.io
